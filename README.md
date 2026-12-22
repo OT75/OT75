@@ -26,7 +26,7 @@ M.Sc. Artificial Intelligence student at BTU Cottbus-Senftenberg · Berlin, Germ
       <br><br>
       Compared with a fixed workflow on 36 scenarios: both passed <b>18/18</b> runs on new cases, and the workflow was faster · LangSmith · Docker Compose, CI
       <br><br>
-      <code>LangGraph</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>OpenAI</code> <code>Docker</code>
+      <code>LangGraph</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>LangSmith</code> <code>Docker</code>
     </td>
   </tr>
   <tr>
