@@ -16,6 +16,19 @@ M.Sc. Artificial Intelligence student at BTU Cottbus-Senftenberg · Berlin, Germ
 ## Featured projects
 
 <table>
+    <tr>
+    <td width="45%">
+      <a href="https://github.com/OT75/shop-support-agent"><img src="https://raw.githubusercontent.com/OT75/shop-support-agent/main/docs/images/demo.gif" alt="A €179 return pauses until a human approves it"/></a>
+    </td>
+    <td>
+      <h3><a href="https://github.com/OT75/shop-support-agent">Shop Support Agent</a></h3>
+      A customer support agent that cancels orders, returns items and changes addresses: the model decides the next step, code enforces the rules, and a human approves large refunds.
+      <br><br>
+      Compared with a fixed workflow on 36 scenarios: both passed <b>18/18</b> runs on new cases, and the workflow was faster · LangSmith · Docker Compose, CI
+      <br><br>
+      <code>LangGraph</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>OpenAI</code> <code>Docker</code>
+    </td>
+  </tr>
   <tr>
     <td width="45%">
       <a href="https://github.com/OT75/hr-triage"><img src="https://raw.githubusercontent.com/OT75/hr-triage/master/docs/images/hr-dashboard.png" alt="HR Triage dashboard"/></a>
